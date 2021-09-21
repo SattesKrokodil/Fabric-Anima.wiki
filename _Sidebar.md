@@ -19,7 +19,7 @@
 ### Useful Tools
 * [Small Stuff](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Small-Stuff)
 * [Dynocaps](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Dynocaps)
-* [Heartbond (teleport to player)](https://github.com/SattesKrokodil/Fabric-Adventure-Pack/wiki/Heartbond-(teleport-to-player))
+* [Heartbond (teleport to player)](https://github.com/SattesKrokodil/Fabric-Anima/wiki/Heartbond-(teleport-to-player))
 * [Claims (FLAN)](https://github.com/SattesKrokodil/Fabric-Anima/wiki/Claims-(FLAN))
 
 ### Dimensions
